@@ -1,0 +1,27 @@
+{
+  "channelId": "UCjW4w55hqRzbToKxjoIq5TQ",
+  "channelTitle": "OMAD Recipes",
+  "publicLongsCount": 0,
+  "publicShortsCount": 2,
+  "publicLongs": [],
+  "publicShorts": [
+    {
+      "id": "Miu194cKmCc",
+      "title": "Creamy Cajun Chicken & Rice Skillet | 25-Minute OMAD Meal",
+      "publishedAt": "2026-12-28T18:33:52-08:00",
+      "durationSec": 49,
+      "durationIso": "PT49S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/Miu194cKmCc/maxresdefault.jpg"
+    },
+    {
+      "id": "29QNK96EZhA",
+      "title": "Garlic Butter Steak & Egg Bowl | 30-Minute OMAD Meal",
+      "publishedAt": "2026-12-28T17:59:52-08:00",
+      "durationSec": 55,
+      "durationIso": "PT55S",
+      "privacyStatus": "public",
+      "thumbnail": "https://i.ytimg.com/vi/29QNK96EZhA/maxresdefault.jpg"
+    }
+  ]
+}

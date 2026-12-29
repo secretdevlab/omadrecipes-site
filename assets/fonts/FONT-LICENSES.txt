@@ -1,0 +1,15 @@
+## Caveat
+Copyright 2014 The Caveat Project Authors (https://github.com/googlefonts/caveat)
+http://scripts.sil.org/OFL
+
+## DMSans
+Copyright 2014 The DM Sans Project Authors (https://github.com/googlefonts/dm-fonts)
+https://scripts.sil.org/OFL
+
+## Hurricane
+Copyright 2016-2021 The Hurricane Project Authors (https://github.com/googlefonts/hurricane)
+https://scripts.sil.org/OFL
+
+## Montserrat
+Copyright 2011 The Montserrat Project Authors (https://github.com/JulietaUla/Montserrat)
+https://openfontlicense.org
