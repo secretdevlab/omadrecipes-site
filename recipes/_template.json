@@ -1,0 +1,48 @@
+{
+  "slug": "replace-with-slug",
+  "title": "Recipe title",
+  "description": "One or two sentences used as the intro, the meta description, and the schema description.",
+  "datePublished": "2026-12-28",
+  "yield": "1 large OMAD meal (serves 1)",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "prepLabel": "10 min",
+  "cookLabel": "20 min",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "10 minutes prep and 20 minutes cooking, 30 minutes total.",
+  "temperatures": [],
+  "tags": ["Dinner", "High-protein"],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": ["OMAD", "one meal a day"],
+  "ingredients": [
+    { "amount": "1 cup", "item": "example ingredient" }
+  ],
+  "steps": [
+    "Write the step without a leading step number."
+  ],
+  "notes": [],
+  "nutrition": null,
+  "video": {
+    "id": null,
+    "title": "YouTube title",
+    "url": null,
+    "uploadDate": "2026-12-28",
+    "type": "short",
+    "description": "Same short description as the recipe, or the full video description when several recipes share one video."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/replace-with-slug.jpg",
+  "imageAlt": "What the finished dish looks like.",
+  "imageWidth": 720,
+  "imageHeight": 720,
+  "socialImage": "/images/replace-with-slug-social.jpg",
+  "socialImageWidth": 1280,
+  "socialImageHeight": 720,
+  "photoCredit": null,
+  "tools": []
+}

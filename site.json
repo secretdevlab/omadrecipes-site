@@ -1,0 +1,47 @@
+{
+  "name": "OMAD Recipes",
+  "url": "https://secretdevlab.github.io/omadrecipes-site",
+  "domain": null,
+  "handle": "@omadrecipes",
+  "channelUrl": "https://www.youtube.com/channel/UCjW4w55hqRzbToKxjoIq5TQ",
+  "subscribeUrl": "https://www.youtube.com/@omadrecipes?sub_confirmation=1",
+  "channelId": "UCjW4w55hqRzbToKxjoIq5TQ",
+  "locale": "en",
+  "description": "Simple one-meal-a-day (OMAD) recipes with high protein and plenty of fiber, with the full ingredients, steps, and USDA FoodData Central nutrition estimates.",
+  "defaultImage": "/images/garlic-butter-steak-egg-bowl-social.jpg",
+  "defaultImageAlt": "Bowl of sliced garlic butter sirloin steak with two fried eggs, sweet potato cubes, broccoli, avocado, and parsley.",
+  "defaultImageWidth": 1280,
+  "defaultImageHeight": 720,
+  "imageWidth": 720,
+  "imageHeight": 720,
+  "analyticsId": null,
+  "pinterestUrl": null,
+  "pinterestDomainVerification": null,
+  "googleSiteVerification": null,
+  "affiliateTag": "247deals0390-20",
+  "tags": [
+    {
+      "name": "Bowls",
+      "description": "Complete meals served in one bowl."
+    },
+    {
+      "name": "One skillet",
+      "description": "Meals cooked in a single skillet."
+    },
+    {
+      "name": "Dinner",
+      "description": "Main dishes for a complete meal."
+    },
+    {
+      "name": "High-protein",
+      "description": "Protein-rich meals with USDA FoodData Central nutrition estimates."
+    },
+    {
+      "name": "High-fiber",
+      "description": "Meals with fiber-rich vegetables, beans, and other ingredients."
+    }
+  ],
+  "medicalDisclaimer": "General info, not medical advice; talk to your doctor.",
+  "affiliateDisclosure": "As an Amazon Associate I earn from qualifying purchases.",
+  "aiDisclosure": "Voiceovers, food images, and video clips on the OMAD Recipes channel are AI-generated."
+}

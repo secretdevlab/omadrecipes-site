@@ -1,0 +1,187 @@
+{
+  "slug": "garlic-butter-steak-egg-bowl",
+  "title": "Garlic Butter Steak & Egg Bowl",
+  "description": "Garlic butter steak and eggs in one skillet, served with sweet potatoes, broccoli, avocado, and fresh parsley. This one-meal-a-day (OMAD) bowl is ready in 30 minutes.",
+  "datePublished": "2026-12-28",
+  "yield": "1 large OMAD meal (serves 1)",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "prepLabel": "10 min",
+  "cookLabel": "20 min",
+  "prepTime": "PT10M",
+  "cookTime": "PT20M",
+  "totalTime": "PT30M",
+  "totalLabel": "30 min",
+  "timeSummary": "10 minutes prep and 20 minutes cooking, 30 minutes total.",
+  "temperatures": [
+    "145°F (63°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "Bowls",
+    "One skillet",
+    "High-protein",
+    "High-fiber"
+  ],
+  "cuisine": null,
+  "category": "Main course",
+  "keywords": [
+    "OMAD",
+    "one meal a day",
+    "garlic butter steak",
+    "steak and eggs",
+    "sweet potato"
+  ],
+  "ingredients": [
+    {
+      "amount": "10 oz",
+      "item": "top sirloin steak"
+    },
+    {
+      "amount": "1 1/2 cups",
+      "item": "1/2-inch cubed sweet potato"
+    },
+    {
+      "amount": "2 cups",
+      "item": "broccoli florets"
+    },
+    {
+      "amount": "1/2",
+      "item": "medium avocado, sliced"
+    },
+    {
+      "amount": "2",
+      "item": "large eggs"
+    },
+    {
+      "amount": "1 1/2 tbsp",
+      "item": "unsalted butter"
+    },
+    {
+      "amount": "3 cloves",
+      "item": "garlic, minced"
+    },
+    {
+      "amount": "1 1/2 tbsp",
+      "item": "olive oil"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "fresh parsley, chopped"
+    },
+    {
+      "amount": "",
+      "item": "Salt & black pepper to taste"
+    }
+  ],
+  "steps": [
+    "Season steak with salt and pepper. Sear in 1 tbsp olive oil over medium-high heat for 6 to 7 minutes until 145°F (63°C) inside, then rest.",
+    "Add 1/2 tbsp olive oil and 1/2-inch sweet potato cubes to the skillet. Cover and cook 8 minutes, stirring once, until golden.",
+    "Toss in broccoli, minced garlic, and butter. Cook 3 minutes until bright green, then move veggies to your bowl.",
+    "Fry 2 eggs in the same skillet for 2 minutes. Slice the rested steak and top your bowl with eggs, avocado, and parsley."
+  ],
+  "notes": [
+    "Rest the steak for 3 to 5 minutes. Cook the sweet potato, broccoli, garlic butter, and eggs over medium heat."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 81 g protein",
+    "proteinContent": "81 g",
+    "fiberLabel": "about 18 g fiber",
+    "fiberContent": "18 g",
+    "caloriesLabel": "about 1455 calories",
+    "calorieContent": "1455 calories",
+    "scope": "per meal",
+    "servings": 1,
+    "caveat": "Nutrition estimate from USDA FoodData Central (SR Legacy). Values are for the whole meal, one serving, rounded for the public figures. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "sources": [
+      {
+        "fdcId": "168726",
+        "name": "Beef, top sirloin, steak, separable lean and fat, trimmed to 1/8\" fat, all grades, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/168726/nutrients"
+      },
+      {
+        "fdcId": "168482",
+        "name": "Sweet potato, raw, unprepared (Includes foods for USDA's Food Distribution Program)",
+        "url": "https://fdc.nal.usda.gov/food-details/168482/nutrients"
+      },
+      {
+        "fdcId": "170379",
+        "name": "Broccoli, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/170379/nutrients"
+      },
+      {
+        "fdcId": "171705",
+        "name": "Avocados, raw, all commercial varieties",
+        "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients"
+      },
+      {
+        "fdcId": "171287",
+        "name": "Egg, whole, raw, fresh",
+        "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients"
+      },
+      {
+        "fdcId": "173430",
+        "name": "Butter, without salt",
+        "url": "https://fdc.nal.usda.gov/food-details/173430/nutrients"
+      },
+      {
+        "fdcId": "169230",
+        "name": "Garlic, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients"
+      },
+      {
+        "fdcId": "170416",
+        "name": "Parsley, fresh",
+        "url": "https://fdc.nal.usda.gov/food-details/170416/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "29QNK96EZhA",
+    "title": "Garlic Butter Steak & Egg Bowl | 30-Minute OMAD Meal",
+    "url": "https://www.youtube.com/watch?v=29QNK96EZhA",
+    "uploadDate": "2026-12-28T17:59:52-08:00",
+    "duration": "PT55S",
+    "type": "short",
+    "description": "Garlic butter steak and eggs in one skillet, served with sweet potatoes, broccoli, avocado, and fresh parsley. This one-meal-a-day (OMAD) bowl is ready in 30 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/garlic-butter-steak-egg-bowl.jpg",
+  "imageAlt": "Bowl of sliced garlic butter sirloin steak with two fried eggs, sweet potato cubes, broccoli, avocado, and parsley.",
+  "imageWidth": 720,
+  "imageHeight": 720,
+  "socialImage": "/images/garlic-butter-steak-egg-bowl-social.jpg",
+  "socialImageWidth": 1280,
+  "socialImageHeight": 720,
+  "photoCredit": null,
+  "tools": [
+    {
+      "name": "Lodge 12-inch cast iron skillet",
+      "url": "https://www.amazon.com/dp/B0118W9HHU?tag=247deals0390-20"
+    },
+    {
+      "name": "TempPro TempSwift instant-read thermometer",
+      "url": "https://www.amazon.com/dp/B01IHHLB3W?tag=247deals0390-20"
+    },
+    {
+      "name": "Victorinox Fibrox 8-inch chef's knife",
+      "url": "https://www.amazon.com/dp/B008M5U1C2?tag=247deals0390-20"
+    },
+    {
+      "name": "John Boos 18-by-12-inch maple cutting board",
+      "url": "https://www.amazon.com/dp/B01H0E4V08?tag=247deals0390-20"
+    },
+    {
+      "name": "OXO 11-pound food scale",
+      "url": "https://www.amazon.com/dp/B079D9B82W?tag=247deals0390-20"
+    }
+  ]
+}

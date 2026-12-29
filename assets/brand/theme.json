@@ -1,0 +1,77 @@
+{
+  "name": "OMAD Recipes",
+  "colors": {
+    "bg_cream": "#F3EAE2",
+    "bg_cream_edge": "#EBE0D6",
+    "dark_brown": "#341C0D",
+    "text_primary": "#241309",
+    "text_body": "#1F120A",
+    "logo_orange": "#DD5906",
+    "mid_brown_circle": "#AE7038",
+    "step_circle_brown": "#B2743B",
+    "icon_brown": "#5E3E26",
+    "swoosh_brown": "#9A6028",
+    "tan_pill": "#EED0A8",
+    "tan_banner": "#F4D4A7",
+    "peach_brush": "#FCE4C2",
+    "peach_highlight": "#FCE3BE",
+    "stats_bar_cream": "#FBF1E3",
+    "step_card_cream": "#F7EEE4",
+    "divider_tan": "#DECAB6",
+    "white": "#FFFFFF"
+  },
+  "fonts": {
+    "logo_wordmark": {
+      "family": "Montserrat",
+      "weight": 700,
+      "file": "branding/fonts/Montserrat-700.ttf"
+    },
+    "header_tracked": {
+      "family": "Montserrat",
+      "weight": 600,
+      "file": "branding/fonts/Montserrat-600.ttf"
+    },
+    "header_bold": {
+      "family": "Montserrat",
+      "weight": 700,
+      "file": "branding/fonts/Montserrat-700.ttf"
+    },
+    "pill_heading": {
+      "family": "Montserrat",
+      "weight": 700,
+      "file": "branding/fonts/Montserrat-700.ttf"
+    },
+    "script_title": {
+      "family": "Hurricane",
+      "weight": 400,
+      "file": "branding/fonts/Hurricane-400.ttf"
+    },
+    "handwritten_caps": {
+      "family": "Caveat",
+      "weight": 600,
+      "file": "branding/fonts/Caveat-600.ttf"
+    },
+    "body_regular": {
+      "family": "DM Sans",
+      "weight": 600,
+      "file": "branding/fonts/DMSans-600.ttf"
+    },
+    "body_bold": {
+      "family": "DM Sans",
+      "weight": 700,
+      "file": "branding/fonts/DMSans-700.ttf"
+    }
+  },
+  "optionalWebBodyFont": "branding/fonts/DMSans-400.ttf",
+  "logo": "branding/omad-logo.png",
+  "icon": "branding/omad-icon-512.png",
+  "banner": "branding/omad-banner.jpg",
+  "decorations": {
+    "paper": "branding/paper.jpg",
+    "leaves-sharp": "branding/leaves-sharp.png",
+    "leaves-blur": "branding/leaves-blur.png",
+    "linen": "branding/linen.png",
+    "directions-brush": "branding/directions-brush.png"
+  },
+  "notes": "Light warm cream kitchen design with dark-brown text, tan and peach brush highlights, and an orange fork-and-knife logo. The logo is a transparent image intended for light backgrounds."
+}

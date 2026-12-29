@@ -1,0 +1,196 @@
+{
+  "slug": "creamy-cajun-chicken-rice-skillet",
+  "title": "Creamy Cajun Chicken & Rice Skillet",
+  "description": "Creamy Cajun chicken and rice made in one skillet, with black beans, red bell pepper, and baby spinach. A large one-meal-a-day (OMAD) meal ready in 25 minutes.",
+  "datePublished": "2026-12-28",
+  "yield": "1 large OMAD meal (serves 1)",
+  "yieldLabel": "1 serving",
+  "yieldCount": 1,
+  "prepLabel": "8 min",
+  "cookLabel": "17 min",
+  "prepTime": "PT8M",
+  "cookTime": "PT17M",
+  "totalTime": "PT25M",
+  "totalLabel": "25 min",
+  "timeSummary": "8 minutes prep and 17 minutes cooking, 25 minutes total.",
+  "temperatures": [
+    "165°F (74°C)"
+  ],
+  "tags": [
+    "Dinner",
+    "One skillet",
+    "High-protein",
+    "High-fiber"
+  ],
+  "cuisine": "Cajun",
+  "category": "Main course",
+  "keywords": [
+    "OMAD",
+    "one meal a day",
+    "Cajun chicken",
+    "chicken and rice",
+    "black beans"
+  ],
+  "ingredients": [
+    {
+      "amount": "10 oz",
+      "item": "boneless skinless chicken breast, cut into 1-inch pieces"
+    },
+    {
+      "amount": "2 cups",
+      "item": "cooked white rice"
+    },
+    {
+      "amount": "1 cup",
+      "item": "chopped red bell pepper"
+    },
+    {
+      "amount": "1 cup",
+      "item": "cooked black beans (or canned black beans, drained and rinsed)"
+    },
+    {
+      "amount": "2 cups",
+      "item": "baby spinach"
+    },
+    {
+      "amount": "1/4 cup",
+      "item": "heavy cream"
+    },
+    {
+      "amount": "1 3/4 tsp",
+      "item": "Cajun spice mix (1 tsp paprika, 1/4 tsp garlic powder, 1/4 tsp dried oregano, 1/4 tsp cayenne)"
+    },
+    {
+      "amount": "1 tbsp",
+      "item": "olive oil, divided into 2 tsp and 1 tsp"
+    },
+    {
+      "amount": "2 tbsp",
+      "item": "water"
+    },
+    {
+      "amount": "",
+      "item": "Salt & black pepper to taste"
+    }
+  ],
+  "steps": [
+    "Cut the chicken into 1-inch pieces. Toss with all the Cajun spice mix, salt, and pepper. Heat 2 tsp olive oil in a 12-inch skillet over medium-high heat. Cook the chicken for 8 minutes, turning occasionally, until it reaches 165°F (74°C) inside. Transfer to a plate.",
+    "Reduce heat to medium. Add the remaining 1 tsp olive oil and the red bell pepper. Cook for 4 minutes, stirring occasionally, until tender.",
+    "Reduce heat to medium-low. Stir in the cooked rice, black beans, heavy cream, and water. Simmer gently for 3 minutes, stirring occasionally, until creamy.",
+    "Return the chicken to the skillet and add the spinach. Stir over medium-low heat for 2 minutes, until the spinach wilts and the chicken is heated through."
+  ],
+  "notes": [
+    "Use leftover cooked white rice, or a plain white rice microwave pouch heated according to the package instructions. Mix the Cajun spices together before cooking."
+  ],
+  "nutrition": {
+    "proteinLabel": "about 93 g protein",
+    "proteinContent": "93 g",
+    "fiberLabel": "about 22 g fiber",
+    "fiberContent": "22 g",
+    "caloriesLabel": "about 1363 calories",
+    "calorieContent": "1363 calories",
+    "scope": "per meal",
+    "servings": 1,
+    "caveat": "Nutrition estimate from USDA FoodData Central (SR Legacy). Values are for the whole meal, one serving, rounded for the public figures. Brands vary; check your labels.",
+    "attribution": "Nutrition estimate from USDA FoodData Central",
+    "sourceUrl": "https://fdc.nal.usda.gov/",
+    "sources": [
+      {
+        "fdcId": "171077",
+        "name": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients"
+      },
+      {
+        "fdcId": "168878",
+        "name": "Rice, white, long-grain, regular, enriched, cooked",
+        "url": "https://fdc.nal.usda.gov/food-details/168878/nutrients"
+      },
+      {
+        "fdcId": "170108",
+        "name": "Peppers, sweet, red, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/170108/nutrients"
+      },
+      {
+        "fdcId": "173735",
+        "name": "Beans, black, mature seeds, cooked, boiled, without salt",
+        "url": "https://fdc.nal.usda.gov/food-details/173735/nutrients"
+      },
+      {
+        "fdcId": "168462",
+        "name": "Spinach, raw",
+        "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients"
+      },
+      {
+        "fdcId": "170859",
+        "name": "Cream, fluid, heavy whipping",
+        "url": "https://fdc.nal.usda.gov/food-details/170859/nutrients"
+      },
+      {
+        "fdcId": "171329",
+        "name": "Spices, paprika",
+        "url": "https://fdc.nal.usda.gov/food-details/171329/nutrients"
+      },
+      {
+        "fdcId": "171325",
+        "name": "Spices, garlic powder",
+        "url": "https://fdc.nal.usda.gov/food-details/171325/nutrients"
+      },
+      {
+        "fdcId": "171328",
+        "name": "Spices, oregano, dried",
+        "url": "https://fdc.nal.usda.gov/food-details/171328/nutrients"
+      },
+      {
+        "fdcId": "170932",
+        "name": "Spices, pepper, red or cayenne",
+        "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients"
+      },
+      {
+        "fdcId": "171413",
+        "name": "Oil, olive, salad or cooking",
+        "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients"
+      }
+    ]
+  },
+  "video": {
+    "id": "Miu194cKmCc",
+    "title": "Creamy Cajun Chicken & Rice Skillet | 25-Minute OMAD Meal",
+    "url": "https://www.youtube.com/watch?v=Miu194cKmCc",
+    "uploadDate": "2026-12-28T18:33:52-08:00",
+    "duration": "PT49S",
+    "type": "short",
+    "description": "Creamy Cajun chicken and rice made in one skillet, with black beans, red bell pepper, and baby spinach. A large one-meal-a-day (OMAD) meal ready in 25 minutes."
+  },
+  "collection": null,
+  "seriesOrder": null,
+  "image": "/images/creamy-cajun-chicken-rice-skillet.jpg",
+  "imageAlt": "Creamy Cajun chicken and rice skillet with black beans, red bell pepper, and spinach in a white bowl.",
+  "imageWidth": 720,
+  "imageHeight": 720,
+  "socialImage": "/images/creamy-cajun-chicken-rice-skillet-social.jpg",
+  "socialImageWidth": 1280,
+  "socialImageHeight": 720,
+  "photoCredit": null,
+  "tools": [
+    {
+      "name": "Lodge 12-inch cast iron skillet",
+      "url": "https://www.amazon.com/dp/B0118W9HHU?tag=247deals0390-20"
+    },
+    {
+      "name": "TempPro TempSwift instant-read thermometer",
+      "url": "https://www.amazon.com/dp/B01IHHLB3W?tag=247deals0390-20"
+    },
+    {
+      "name": "Victorinox Fibrox 8-inch chef's knife",
+      "url": "https://www.amazon.com/dp/B008M5U1C2?tag=247deals0390-20"
+    },
+    {
+      "name": "John Boos 18-by-12-inch maple cutting board",
+      "url": "https://www.amazon.com/dp/B01H0E4V08?tag=247deals0390-20"
+    },
+    {
+      "name": "OXO 3-piece silicone spatula set",
+      "url": "https://www.amazon.com/dp/B088P4DXBH?tag=247deals0390-20"
+    }
+  ]
+}
