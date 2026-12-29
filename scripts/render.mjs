@@ -99,6 +99,7 @@ export function documentHtml({
   main,
   current,
   includeSearchScript = false,
+  includeRecipeScript = false,
   pinterestImage,
   showBlog = false,
 }) {
@@ -174,6 +175,7 @@ export function documentHtml({
     </div>
   </footer>
   ${includeSearchScript ? `<script src="${sitePath(site, "/js/home.js")}" defer></script>` : ""}
+  ${includeRecipeScript ? `<script src="${sitePath(site, "/js/recipe.js")}" defer></script>` : ""}
 </body>
 </html>
 `;
@@ -210,14 +212,28 @@ function tagLinks(site, tags) {
     .join("")}</ul>`;
 }
 
-function videoFrame(video) {
+function videoFrame(site, video, recipe = null) {
   if (!video?.id) return "";
   const short = video.type === "short" ? " is-short" : "";
   const src = `https://www.youtube-nocookie.com/embed/${video.id}`;
-  return `<div class="video-block no-print">
+  const facadeImage = recipe?.image || recipe?.verticalImage || "";
+  const facadeAlt = recipe?.imageAlt || video.title;
+  const facade = recipe
+    ? `<button class="video-facade" type="button" aria-label="${escapeHtml(`Play the Short for ${recipe.title}`)}">
+        <img src="${sitePath(site, facadeImage)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(facadeAlt)}">
+        <span class="video-play">Play Short</span>
+      </button>`
+    : "";
+  return `<div class="video-block no-print" data-short-embed>
+    ${facade}
     <div class="video-frame${short}">
       <iframe src="${escapeHtml(src)}" title="${escapeHtml(`YouTube video: ${video.title}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
     </div>
+    <noscript>
+      <div class="video-frame${short}">
+        <iframe src="${escapeHtml(src)}" title="${escapeHtml(`YouTube video: ${video.title}`)}" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+      </div>
+    </noscript>
     <p class="video-caption">${externalLink(video.url, `Watch “${video.title}” on YouTube`)}</p>
   </div>`;
 }
@@ -341,6 +357,7 @@ function nutritionBlock(nutrition) {
     <h2>Nutrition estimate</h2>
     <p><strong>${escapeHtml(nutrition.proteinLabel)}</strong>, <strong>${escapeHtml(nutrition.fiberLabel)}</strong>, and <strong>${escapeHtml(nutrition.caloriesLabel)}</strong>, ${escapeHtml(nutrition.scope)}.</p>
     <p>${escapeHtml(nutrition.caveat)}</p>
+    ${disclaimerNote()}
     <details class="usda">
       <summary>USDA FoodData Central sources</summary>
       <ul>${sources}</ul>
@@ -393,49 +410,54 @@ export function renderRecipe(site, recipe, collection, recipes, showBlog = false
         .map((note) => `<li>${richText(note)}</li>`)
         .join("")}</ul></section>`
     : "";
-  const temps = recipe.temperatures.length
-    ? `<p class="temp-line">Temperatures: ${recipe.temperatures.map((item) => escapeHtml(item)).join(", ")}.</p>`
-    : "";
   const serving = recipe.serving
     ? `<p class="yield-line">Serving: ${escapeHtml(recipe.serving)}</p>`
     : "";
   const credit = recipe.photoCredit ? `<figcaption class="photo-credit">${richText(recipe.photoCredit)}</figcaption>` : "";
+  const tempStat = recipe.temperatures.length
+    ? stat("Temp", recipe.temperatures.join(", "))
+    : "";
   const main = `<article class="recipe wrap">
     <p class="print-url">${escapeHtml(pageUrl(site, `/recipes/${recipe.slug}/`))}</p>
     ${breadcrumbs(site, crumbItems)}
-    <header class="recipe-head">
-      ${series}
-      <p class="script-kicker">One meal a day</p>
-      <h1>${escapeHtml(recipe.title)}</h1>
-      <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(recipe.datePublished)}">${escapeHtml(formatDate(recipe.datePublished))}</time></p>
-      <p class="lede">${escapeHtml(recipe.description)}</p>
-      ${tagLinks(site, recipe.tags)}
-      ${disclaimerNote()}
-    </header>
-    <div class="stats" aria-label="Time, yield, and nutrition estimate">
-      ${stat("Prep", recipe.prepLabel)}
-      ${stat("Cook", recipe.cookLabel)}
-      ${stat("Total", recipe.totalLabel)}
-      ${stat("Yield", recipe.yieldLabel)}
-      ${recipe.nutrition ? stat("Protein", recipe.nutrition.proteinLabel) : ""}
-      ${recipe.nutrition ? stat("Fiber", recipe.nutrition.fiberLabel) : ""}
-      ${recipe.nutrition ? stat("Calories", recipe.nutrition.caloriesLabel) : ""}
+    <div class="recipe-hero">
+      <div class="recipe-hero-copy">
+        <header class="recipe-head">
+          ${series}
+          <p class="script-kicker">One meal a day</p>
+          <h1>${escapeHtml(recipe.title)}</h1>
+          <p class="byline">${escapeHtml(site.name)} · <time datetime="${escapeHtml(recipe.datePublished)}">${escapeHtml(formatDate(recipe.datePublished))}</time></p>
+          <p class="lede">${escapeHtml(recipe.description)}</p>
+          ${tagLinks(site, recipe.tags)}
+        </header>
+        <div class="stats" aria-label="Time, yield, temperature, and nutrition estimate">
+          ${stat("Prep", recipe.prepLabel)}
+          ${stat("Cook", recipe.cookLabel)}
+          ${stat("Total", recipe.totalLabel)}
+          ${stat("Yield", recipe.yieldLabel)}
+          ${tempStat}
+          ${recipe.nutrition ? stat("Protein", recipe.nutrition.proteinLabel) : ""}
+          ${recipe.nutrition ? stat("Fiber", recipe.nutrition.fiberLabel) : ""}
+          ${recipe.nutrition ? stat("Calories", recipe.nutrition.caloriesLabel) : ""}
+        </div>
+        <p class="time-summary sr-only">${escapeHtml(recipe.timeSummary)}</p>
+        <p class="cta-row no-print">${subscribeButton(site)} <button class="print-btn" type="button" onclick="window.print()">Print recipe</button></p>
+        ${pinterestSave(site, recipe)}
+        <nav class="jump no-print" aria-label="On this page">
+          <a href="#ingredients">Ingredients</a>
+          <a href="#steps">Steps</a>
+          ${recipe.nutrition ? `<a href="#nutrition">Nutrition estimate</a>` : ""}
+          ${recipe.tools.length ? `<a href="#tools">Kitchen tools</a>` : ""}
+        </nav>
+      </div>
+      <div class="recipe-hero-media">
+        ${videoFrame(site, recipe.video, recipe)}
+        <figure class="print-photo">
+          <img src="${sitePath(site, recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}">
+          ${credit}
+        </figure>
+      </div>
     </div>
-    <p class="time-summary">${escapeHtml(recipe.timeSummary)}</p>
-    ${temps}
-    <p class="cta-row no-print">${subscribeButton(site)} <button class="print-btn" type="button" onclick="window.print()">Print recipe</button></p>
-    ${pinterestSave(site, recipe)}
-    <nav class="jump no-print" aria-label="On this page">
-      <a href="#ingredients">Ingredients</a>
-      <a href="#steps">Steps</a>
-      ${recipe.nutrition ? `<a href="#nutrition">Nutrition estimate</a>` : ""}
-      ${recipe.tools.length ? `<a href="#tools">Kitchen tools</a>` : ""}
-    </nav>
-    <figure class="hero-photo">
-      <img src="${sitePath(site, recipe.image)}" width="${recipe.imageWidth}" height="${recipe.imageHeight}" alt="${escapeHtml(recipe.imageAlt)}" fetchpriority="high">
-      ${credit}
-    </figure>
-    ${videoFrame(recipe.video)}
     <div class="recipe-columns">
       <section class="ingredients-panel" id="ingredients" aria-labelledby="ingredients-heading">
         <h2 id="ingredients-heading">Ingredients</h2>
@@ -471,7 +493,15 @@ export function renderRecipe(site, recipe, collection, recipes, showBlog = false
     current: "recipes",
     pinterestImage: recipe.pinterestImage,
     showBlog,
+    includeRecipeScript: Boolean(recipe.video?.id),
   });
+}
+
+function compactEstimate(nutrition) {
+  const protein = nutrition.proteinContent.replace(/\s*g$/, "g");
+  const fiber = nutrition.fiberContent.replace(/\s*g$/, "g");
+  const calories = Number(String(nutrition.calorieContent).replace(/[^\d]/g, "")).toLocaleString("en-US");
+  return `Estimated: ${protein} protein · ${fiber} fiber · ${calories} kcal`;
 }
 
 function card(site, recipe) {
@@ -493,7 +523,7 @@ function card(site, recipe) {
     .toLowerCase();
   const kicker = recipe.tags.find((tag) => tag !== "High-protein" && tag !== "High-fiber") || recipe.tags[0];
   const estimate = recipe.nutrition
-    ? `<p class="card-protein">${escapeHtml(recipe.nutrition.proteinLabel)} · ${escapeHtml(recipe.nutrition.fiberLabel)} · ${escapeHtml(recipe.nutrition.caloriesLabel)}</p>`
+    ? `<p class="card-protein">${escapeHtml(compactEstimate(recipe.nutrition))}</p>`
     : "";
   const badge = recipe.video?.type === "short" && recipe.video.id ? `<span class="badge">Short</span>` : "";
   const href = sitePath(site, `/recipes/${recipe.slug}/`);
@@ -596,7 +626,8 @@ export function renderHome(site, recipes, collections, latestHtml = "", videos =
         }).join("")}
       </section>`
     : "";
-  const shortsHtml = videos.publicShorts.length
+  const shortsAlreadyListed = videos.publicShorts.every((video) => recipeByVideo.has(video.id));
+  const shortsHtml = videos.publicShorts.length && (!shortsAlreadyListed || recipes.length > 6)
     ? `<section class="shorts-section" aria-labelledby="shorts-heading">
         ${sectionHead("Newest first", "Newest Shorts")}
         <p class="section-lede" id="shorts-heading">${videos.publicShorts.length} public Shorts from the channel.</p>
@@ -605,6 +636,18 @@ export function renderHome(site, recipes, collections, latestHtml = "", videos =
         </div>
       </section>`
     : "";
+  const featuredRecipe = recipes[0];
+  const heroMedia = featuredRecipe
+    ? `<a class="hero-feature" href="${sitePath(site, `/recipes/${featuredRecipe.slug}/`)}">
+        <img src="${sitePath(site, featuredRecipe.image)}" width="${featuredRecipe.imageWidth}" height="${featuredRecipe.imageHeight}" alt="${escapeHtml(featuredRecipe.imageAlt)}">
+        <span class="hero-feature-caption">
+          <span class="kicker">Newest recipe</span>
+          <strong>${escapeHtml(featuredRecipe.title)}</strong>
+        </span>
+      </a>`
+    : `<figure class="hero-banner">
+        <img src="${sitePath(site, "/brand/omad-banner.jpg")}" width="2560" height="1440" alt="OMAD Recipes channel banner.">
+      </figure>`;
   const main = `<div class="wrap">
     <header class="page-head hero">
       <div class="hero-copy">
@@ -614,9 +657,7 @@ export function renderHome(site, recipes, collections, latestHtml = "", videos =
         <p class="lede">${escapeHtml(lede)}</p>
         <p class="cta-row">${subscribeButton(site)}</p>
       </div>
-      <figure class="hero-banner">
-        <img src="${sitePath(site, "/brand/omad-banner.jpg")}" width="2560" height="1440" alt="OMAD Recipes channel banner with decorative plated meals.">
-      </figure>
+      ${heroMedia}
     </header>
     ${featuredHtml}
     ${shortsHtml}
@@ -894,7 +935,7 @@ export function renderCollection(site, collection, recipes, showBlog = false) {
       <img src="${sitePath(site, collection.image)}" width="${collection.imageWidth}" height="${collection.imageHeight}" alt="${escapeHtml(collection.imageAlt)}" fetchpriority="high">
       ${credit}
     </figure>
-    ${videoFrame(collection.video)}
+    ${videoFrame(site, collection.video)}
     ${nutrition}
     <section>
       <h2>Recipes in this video</h2>
